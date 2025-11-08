@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "features": {
+    "categorical": [
+      "Location_Risk",
+      "Animal_Type",
+      "Bite_Severity",
+      "Vaccination_Status",
+      "PEP",
+      "Wound_Location",
+      "Animal_Vaccination"
+    ],
+    "numerical": [
+      "Age",
+      "Time_Since_Exposure"
+    ]
+  },
+  "categories": {
+    "Location_Risk": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Animal_Type": [
+      "Dog",
+      "Cat",
+      "Monkey",
+      "Bat",
+      "Fox",
+      "Raccoon",
+      "Other"
+    ],
+    "Bite_Severity": [
+      "Scratch",
+      "Minor Bite",
+      "Deep Bite"
+    ],
+    "Vaccination_Status": [
+      "Unvaccinated",
+      "Partially Vaccinated",
+      "Fully Vaccinated"
+    ],
+    "PEP": [
+      "Not Taken",
+      "Started",
+      "Completed"
+    ],
+    "Wound_Location": [
+      "Hand",
+      "Leg",
+      "Face",
+      "Neck",
+      "Torso"
+    ],
+    "Animal_Vaccination": [
+      "Unknown",
+      "Vaccinated",
+      "Not Vaccinated"
+    ]
+  },
+  "target": "risk_score",
+  "metrics": {
+    "r2": 0.9440254018278159,
+    "mae": 3.5929863598145326
+  }
+}
